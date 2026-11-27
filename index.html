@@ -1,0 +1,676 @@
+﻿<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <title>R-WORKS · KRAKEN 4 — Smart Irrigation, Engineered Local-First</title>
+  <meta name="description" content="KRAKEN 4 by R-WORKS: centralina di irrigazione smart a 4 zone 24V AC. Montaggio in 5 minuti senza cacciavite, OLED + joystick ALPS a 7 vie, Home Assistant nativo, 0 €/mese.">
+
+  <meta property="og:title" content="R-WORKS · KRAKEN 4">
+  <meta property="og:description" content="4 tentacoli. Montaggio in 5 minuti senza cacciavite. 100% Local-First. Zero abbonamenti.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/stills/still_v2_000.webp">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%2305080D'/%3E%3Crect x='1.5' y='1.5' width='25' height='25' rx='6' fill='none' stroke='%2322C55E' stroke-opacity='.55' stroke-width='1.5'/%3E%3Cpath d='M9 19.5V8.5H15.5C17.7 8.5 19.5 10.3 19.5 12.5C19.5 14.7 17.7 16.5 15.5 16.5H9M14.8 16.5L19.5 20' fill='none' stroke='%2322C55E' stroke-width='2.3' stroke-linecap='square'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+
+  <script defer src="oled-firmware.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skip_content">Vai al contenuto principale</a>
+
+  <!-- Subtle Film Grain Overlay (Unifies 3D Cycles Renders & Eliminates Dark Banding) -->
+  <div class="page-grain" aria-hidden="true"></div>
+
+  <!-- Native CSS Scroll-Driven Top Progress Hairline -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Minimalist Big-Tech Floating Liquid-Glass Header -->
+  <header class="site-header liquid-glass" id="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-lockup" aria-label="R-WORKS KRAKEN 4">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none">
+            <rect x="1.5" y="1.5" width="25" height="25" rx="6" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M9 19.5V8.5H15.5C17.7 8.5 19.5 10.3 19.5 12.5C19.5 14.7 17.7 16.5 15.5 16.5H9" stroke="#22C55E" stroke-width="2.1" stroke-linecap="square"/>
+            <path d="M14.8 16.5L19.5 20" stroke="#22C55E" stroke-width="2.1" stroke-linecap="square"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">R-WORKS</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-model">KRAKEN 4</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#cinema-track" data-i18n="nav_arch">Esploso 3D</a>
+        <a href="#simulator" data-i18n="nav_demo">Prova Display</a>
+        <a href="#specs" data-i18n="nav_specs">Ingegneria</a>
+        <a href="#compare" data-i18n="nav_compare">Confronto</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="it" aria-pressed="true">IT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#waitlist" class="btn btn-primary btn-sm" data-i18n="nav_cta">Lotto 1</a>
+        <button type="button" class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Accessible Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+      <a href="#cinema-track" data-i18n="nav_arch">Esploso 3D</a>
+      <a href="#simulator" data-i18n="nav_demo">Prova Display</a>
+      <a href="#specs" data-i18n="nav_specs">Ingegneria</a>
+      <a href="#compare" data-i18n="nav_compare">Confronto</a>
+      <a href="#waitlist" class="btn btn-primary btn-lg" data-i18n="hero_cta_primary">Prenota il Lotto 1</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- =================================================================== -->
+    <!-- MONUMENTAL CONTINUOUS CINEMA STAGE (HERO -> 880vh 3D TEARDOWN)      -->
+    <!-- =================================================================== -->
+    <section id="top" class="cinema-section">
+      <div id="cinema-track" class="cinema-track">
+        <div class="cinema-sticky" id="cinema-sticky">
+          <!-- Faint Precision Dot-Grid Backdrop -->
+          <div class="stage-dot-grid" aria-hidden="true"></div>
+
+          <!-- Dynamic Subtle Studio Backlight Halo Behind Transparent 3D Render -->
+          <div class="studio-halo" id="studio-halo" aria-hidden="true"></div>
+
+          <!-- Hero Typography Layer (Choreographed Entrance -> Graceful Scroll Dissolve) -->
+          <div class="hero-overlay" id="hero-overlay">
+            <p class="hero-eyebrow appear" style="--d:.04s" data-i18n="hero_eyebrow">R-WORKS · HARDWARE INDIPENDENTE</p>
+            <h1 class="hero-monument appear" style="--d:.12s">KRAKEN 4</h1>
+            <p class="hero-statement appear" style="--d:.22s" data-i18n="hero_statement">
+              4 tentacoli sul tuo giardino. Montaggio in 5 minuti. Zero abbonamenti.
+            </p>
+            <div class="hero-cta-row appear" style="--d:.32s">
+              <a href="#waitlist" class="btn btn-primary btn-lg" data-i18n="hero_cta_primary">Prenota il Lotto 1</a>
+              <a href="#simulator" class="btn btn-glass btn-lg" data-i18n="hero_cta_secondary">Prova il vero Firmware</a>
+            </div>
+          </div>
+
+          <!-- Full-Bleed High-Res Transparent RGBA 3D Canvas Stage -->
+          <div class="product-stage" id="product-stage">
+            <div class="product-stage-parallax" id="product-stage-parallax">
+              <canvas id="kraken-canvas" width="1440" height="900" aria-hidden="true"></canvas>
+              <img
+                id="hero-poster-img"
+                src="assets/stills/still_v2_000.webp"
+                alt="R-WORKS KRAKEN 4 — centralina di irrigazione smart a 4 zone in nero opaco e verde smeraldo"
+                width="1920"
+                height="1200"
+                fetchpriority="high"
+                decoding="async"
+                class="hero-poster-img"
+              >
+            </div>
+          </div>
+
+          <!-- Scroll Cue at Hero Bottom -->
+          <div class="hero-scroll-hint appear" style="--d:.44s" id="hero-scroll-hint" aria-hidden="true">
+            <span data-i18n="hero_scroll">Scorri lentamente per aprire KRAKEN 4</span>
+            <span class="scroll-line"></span>
+          </div>
+
+          <!-- 4 Architectural Story Callouts (Long Dwell Plateaus, Liquid-Glass Rim) -->
+          <div class="story-overlays" aria-live="off">
+            <article class="story-panel liquid-glass panel-left" data-panel="0">
+              <span class="story-index" data-i18n="s1_idx">01 — DESIGN INDUSTRIALE</span>
+              <h2 data-i18n="s1_title">Costruita per farsi guardare.</h2>
+              <p data-i18n="s1_body">
+                Scocca compatta a doppio livello nero carbonio, finestra trasparente sui 4 stadi di potenza, display OLED ad alto contrasto e joystick meccanico ALPS a 7 vie.
+              </p>
+              <div class="story-specs-mini">
+                <span>170 × 144 × 63 mm</span>
+                <span>OLED 128×64</span>
+                <span data-i18n="s1_tag3">ALPS 7-VIE</span>
+              </div>
+            </article>
+
+            <article class="story-panel liquid-glass panel-right" data-panel="1">
+              <span class="story-index" data-i18n="s2_idx">02 — ARCHITETTURA INTERNA</span>
+              <h2 data-i18n="s2_title">Ingegneria vera sotto il cofano.</h2>
+              <p data-i18n="s2_body">
+                PCB custom progettata su misura, ESP32 con Wi-Fi e MQTT su TLS, 4 uscite a stato solido optoisolate e sicurezza failsafe Hi-Z: a ogni avvio o riavvio l’acqua resta sempre chiusa.
+              </p>
+              <div class="story-specs-mini">
+                <span>ESP32 TLS</span>
+                <span>4× SSR 24V AC</span>
+                <span>WATCHDOG 45S</span>
+              </div>
+            </article>
+
+            <article class="story-panel liquid-glass panel-left" data-panel="2">
+              <span class="story-index" data-i18n="s3_idx">03 — MONTAGGIO IN 5 MINUTI</span>
+              <h2 data-i18n="s3_title">Alza la leva. Infila il filo. Fatto.</h2>
+              <p data-i18n="s3_body">
+                Morsetti rapidi a leva senza cacciavite. Colleghi le 4 valvole nell’ordine che vuoi: il Wizard integrato le attiva una alla volta e misura l’assorbimento reale di ogni bobina.
+              </p>
+              <div class="story-specs-mini">
+                <span data-i18n="s3_tag1">ZERO CACCIAVITE</span>
+                <span data-i18n="s3_tag2">DIAGNOSI mA</span>
+                <span data-i18n="s3_tag3">WIZARD ZONE</span>
+              </div>
+            </article>
+
+            <article class="story-panel liquid-glass panel-right" data-panel="3">
+              <span class="story-index" data-i18n="s4_idx">04 — 100% LOCAL-FIRST</span>
+              <h2 data-i18n="s4_title">Nessun cloud obbligatorio. 0 €/mese.</h2>
+              <p data-i18n="s4_body">
+                12 programmi salvati nella memoria flash NVS locale: irriga puntuale anche se internet cade. Integrazione nativa Home Assistant &amp; MQTT e salto pioggia automatico gratuito.
+              </p>
+              <div class="story-specs-mini">
+                <span>OFFLINE READY</span>
+                <span>HOME ASSISTANT</span>
+                <span data-i18n="s4_tag3">0 €/MESE</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Sleek Bottom Timeline Rail -->
+          <div class="cinema-rail" id="cinema-rail" aria-hidden="true">
+            <div class="rail-steps liquid-glass">
+              <button type="button" class="rail-step is-active" data-rail="0" tabindex="-1" data-i18n="rail_1">01 · Scocca</button>
+              <button type="button" class="rail-step" data-rail="1" tabindex="-1" data-i18n="rail_2">02 · Elettronica</button>
+              <button type="button" class="rail-step" data-rail="2" tabindex="-1" data-i18n="rail_3">03 · Morsetti</button>
+              <button type="button" class="rail-step" data-rail="3" tabindex="-1" data-i18n="rail_4">04 · Local-First</button>
+            </div>
+            <div class="rail-telemetry liquid-glass">
+              <span id="frame-status-pill" class="mono-subtle">HD 3D READY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Static High-Res Storyboard for prefers-reduced-motion -->
+      <div class="reduced-motion-gallery container">
+        <div class="rm-grid">
+          <figure class="rm-card">
+            <img src="assets/stills/still_v2_000.webp" alt="KRAKEN 4 chiusa" width="1920" height="1200" loading="lazy">
+            <figcaption><strong data-i18n="s1_title">Costruita per farsi guardare.</strong><p data-i18n="s1_body">Scocca a doppio livello nero carbonio, OLED 128×64 e joystick ALPS a 7 vie.</p></figcaption>
+          </figure>
+          <figure class="rm-card">
+            <img src="assets/stills/still_v2_068.webp" alt="KRAKEN 4 esploso interno" width="1920" height="1200" loading="lazy">
+            <figcaption><strong data-i18n="s2_title">Ingegneria vera sotto il cofano.</strong><p data-i18n="s2_body">PCB custom, ESP32 TLS, 4 uscite a stato solido e morsetti a leva rapidi.</p></figcaption>
+          </figure>
+          <figure class="rm-card">
+            <img src="assets/stills/still_v2_119.webp" alt="KRAKEN 4 vista frontale accesa" width="1920" height="1200" loading="lazy">
+            <figcaption><strong data-i18n="s4_title">100% Local-First. 0 €/mese.</strong><p data-i18n="s4_body">Funziona anche senza internet, con Home Assistant e MQTT nativi.</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- KEY METRICS MONOLITH STRIP                                          -->
+    <!-- =================================================================== -->
+    <section class="metrics-strip">
+      <div class="container metrics-row">
+        <div class="monolith-stat" data-reveal style="--d:0s">
+          <span class="stat-num">5 min</span>
+          <span class="stat-lbl" data-i18n="st1">Montaggio con morsetti a leva</span>
+        </div>
+        <div class="monolith-stat" data-reveal style="--d:.08s">
+          <span class="stat-num accent-emerald" data-i18n="st2_num">0 €</span>
+          <span class="stat-lbl" data-i18n="st2">Canone mensile, per sempre</span>
+        </div>
+        <div class="monolith-stat" data-reveal style="--d:.16s">
+          <span class="stat-num">4× 24V</span>
+          <span class="stat-lbl" data-i18n="st3">Canali stato solido failsafe Hi-Z</span>
+        </div>
+        <div class="monolith-stat" data-reveal style="--d:.24s">
+          <span class="stat-num">12 slot</span>
+          <span class="stat-lbl" data-i18n="st4">Programmi locali in flash NVS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 2: 100% EXACT 1:1 FIRMWARE OLED & ALPS 7-WAY SIMULATOR      -->
+    <!-- =================================================================== -->
+    <section id="simulator" class="section-pad simulator-section">
+      <div class="container">
+        <div class="section-header centered-header" data-reveal>
+          <span class="section-eyebrow" data-i18n="sim_eyebrow">EMULATORE FIRMWARE REALE · PIXEL-ACCURATE 128×64</span>
+          <h2 class="section-title" data-i18n="sim_title">Il vero firmware. Provalo dal vivo.</h2>
+          <p class="section-subtitle" data-i18n="sim_subtitle">
+            Questo non è un mockup: gira la stessa macchina a stati del firmware ESP32 reale. Spingi a sinistra per il Wi-Fi, a destra per le Valvole, ruota la ghiera per i valori e tieni premuto 3 secondi per il Kill Switch.
+          </p>
+        </div>
+
+        <!-- Spatial Navigation Map Banner -->
+        <div class="spatial-map" aria-label="Mappa spaziale navigazione joystick" data-reveal style="--d:.08s">
+          <span class="map-node" id="map-wifi" data-i18n="map_wifi">[ Wi-Fi &amp; Portale ]</span>
+          <span class="map-arrow" data-i18n="map_left">◄ Sinistra</span>
+          <span class="map-node map-center is-current" id="map-dash">[ DASHBOARD 2×2 ]</span>
+          <span class="map-arrow" data-i18n="map_right">Destra ►</span>
+          <span class="map-node" id="map-valves" data-i18n="map_valves">[ VALVOLE → PROGRAMMA / MANUALE ]</span>
+        </div>
+
+        <div class="bench-grid">
+          <!-- Left: Physical Hardware Console (128x64 SSD1306 + 7-Way ALPS RKJXT1F42001) -->
+          <div class="hardware-console" data-reveal style="--d:.06s">
+            <div class="console-top">
+              <div class="console-id">
+                <span class="brand-name">R-WORKS</span>
+                <span class="brand-model">KRAKEN 4</span>
+              </div>
+              <div class="console-top-actions">
+                <button type="button" class="micro-btn" id="btn-sim-reboot" title="Riavvia e mostra animazione di boot">
+                  <span data-i18n="sim_reboot">Boot Reset</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- OLED 128x64 + 4 SSR LEDs -->
+            <div class="faceplate-row">
+              <div class="oled-frame">
+                <div class="oled-glass">
+                  <canvas id="oled-canvas" width="384" height="192" aria-label="Schermo OLED 128x64 del firmware KRAKEN 4"></canvas>
+                </div>
+                <div class="oled-caption">
+                  <span>SSD1306 · I²C</span>
+                  <span id="sim-state-badge" class="mono-emerald">DASHBOARD</span>
+                </div>
+              </div>
+
+              <div class="ssr-bay-panel" aria-label="Stato 4 canali relè">
+                <span class="ssr-bay-label">OMRON SSR</span>
+                <div class="ssr-leds-grid">
+                  <div class="ssr-slot"><span class="ssr-pill" id="hw-led-0"></span><small>V1</small></div>
+                  <div class="ssr-slot"><span class="ssr-pill" id="hw-led-1"></span><small>V2</small></div>
+                  <div class="ssr-slot"><span class="ssr-pill" id="hw-led-2"></span><small>V3</small></div>
+                  <div class="ssr-slot"><span class="ssr-pill" id="hw-led-3"></span><small>V4</small></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Captive Portal Drawer (Appears automatically when STATE_WIFI_PORTAL_RUN is active!) -->
+            <div id="captive-portal-card" class="captive-portal-card" hidden>
+              <div class="cp-head">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <strong data-i18n="cp_title">Smartphone connesso a "Kraken-4-Setup"</strong>
+              </div>
+              <p id="cp-ssid-label">Rete selezionata: Casa_Fibra_24</p>
+              <div class="cp-row">
+                <input type="password" value="••••••••••" aria-label="Password Wi-Fi simulata" class="cp-input" readonly>
+                <button type="button" id="cp-connect-btn" class="btn btn-primary btn-sm" data-i18n="cp_btn">Connetti</button>
+              </div>
+            </div>
+
+            <!-- Physical ALPS RKJXT1F42001 7-Way Control Cluster -->
+            <div class="alps-cluster">
+              <div class="alps-wheel-wrap" id="alps-wheel-wrap" title="Usa anche la rotellina del mouse qui sopra per ruotare l'encoder">
+                <!-- 3-Second Hold Progress SVG Ring -->
+                <svg class="hold-ring-svg" viewBox="0 0 196 196" aria-hidden="true">
+                  <circle cx="98" cy="98" r="90" stroke="rgba(255,255,255,0.07)" stroke-width="3" fill="none"/>
+                  <circle id="hold-progress-circle" cx="98" cy="98" r="90" stroke="#EF4444" stroke-width="4" fill="none"
+                          stroke-dasharray="565.5" stroke-dashoffset="565.5" stroke-linecap="round"/>
+                </svg>
+
+                <!-- 4 Directional Push Switches (ONLY Navigation: u / j / l / r) -->
+                <button type="button" class="dir-pad dir-up" data-cmd="u" aria-label="Spinta Su">
+                  <svg viewBox="0 0 16 16" fill="none"><path d="M4 10L8 6L12 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button type="button" class="dir-pad dir-left" data-cmd="l" aria-label="Spinta Sinistra">
+                  <svg viewBox="0 0 16 16" fill="none"><path d="M10 4L6 8L10 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button type="button" class="dir-pad dir-right" data-cmd="r" aria-label="Spinta Destra">
+                  <svg viewBox="0 0 16 16" fill="none"><path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button type="button" class="dir-pad dir-down" data-cmd="j" aria-label="Spinta Giù">
+                  <svg viewBox="0 0 16 16" fill="none"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+
+                <!-- Knurled Rotary Cap + Center Push (Click = 'c', Hold 3s = 'k') -->
+                <button type="button" class="alps-knob" id="alps-center-btn" aria-label="Premi per Click, tieni premuto 3 secondi per Kill Switch">
+                  <span class="knob-knurl" id="knob-knurl" aria-hidden="true"></span>
+                  <span class="knob-green-ring" aria-hidden="true"></span>
+                  <span class="knob-label">PUSH<small>3s KILL</small></span>
+                </button>
+              </div>
+
+              <!-- Encoder Rotation Detents & Live Contextual Firmware Cheat-Sheet -->
+              <div class="alps-side-controls">
+                <div class="encoder-label" data-i18n="enc_label">GHIERA ROTATIVA (SOLO VALORI)</div>
+                <div class="encoder-btns">
+                  <button type="button" class="enc-btn" data-rot="-1" aria-label="Ruota in senso antiorario (-)">
+                    <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 9A5 5 0 1 1 5.6 12.7M4 5V9H8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>CCW (−)</span>
+                  </button>
+                  <button type="button" class="enc-btn" data-rot="1" aria-label="Ruota in senso orario (+)">
+                    <span>CW (+)</span>
+                    <svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M14 9A5 5 0 1 0 12.4 12.7M14 5V9H10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+
+                <button type="button" class="hold-shortcut-btn" id="btn-hold-shortcut">
+                  <span data-i18n="sim_hold_btn">Pressione 3s (Kill Switch / Scollega Wi-Fi)</span>
+                </button>
+
+                <!-- Dynamic Contextual Hint Based on Exact Current Firmware State -->
+                <div class="context-guide" id="sim-context-guide" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Bidirectional Synced Web Hub (IoT-HUB MQTT Twin) -->
+          <div class="hub-twin" data-reveal style="--d:.14s">
+            <div class="hub-twin-head">
+              <div>
+                <span class="mono-emerald">HIVEMQ CLOUD · WSS 8884</span>
+                <h3 data-i18n="hub_title">Dashboard Web Sincronizzata</h3>
+              </div>
+              <div class="lwt-badge is-online" id="hub-lwt-badge">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span id="hub-lwt-text">ONLINE · TLS</span>
+              </div>
+            </div>
+
+            <p class="hub-desc" data-i18n="hub_desc">
+              Attiva una zona da qui (timer di sicurezza automatico da 15 min) o avviala dal menu VALVOLE → TIMER MANUALE sull'OLED: i due schermi restano sempre allineati tramite stati MQTT retained.
+            </p>
+
+            <div class="hub-zones-list" id="hub-zones-list">
+              <div class="hub-zone-row" data-hub-row="0">
+                <div class="hz-info">
+                  <div class="hz-top"><span class="hz-id">V1</span><strong data-i18n="z1_name">Fasce / Prato</strong></div>
+                  <span class="hz-sched" id="hz-sched-0">Prossimo: --</span>
+                </div>
+                <button type="button" class="hz-toggle" data-remote-valve="0" aria-pressed="true">ON</button>
+              </div>
+
+              <div class="hub-zone-row" data-hub-row="1">
+                <div class="hz-info">
+                  <div class="hz-top"><span class="hz-id">V2</span><strong data-i18n="z2_name">Cortile Anteriore</strong></div>
+                  <span class="hz-sched" id="hz-sched-1">Prossimo: --</span>
+                </div>
+                <button type="button" class="hz-toggle" data-remote-valve="1" aria-pressed="false">OFF</button>
+              </div>
+
+              <div class="hub-zone-row" data-hub-row="2">
+                <div class="hz-info">
+                  <div class="hz-top"><span class="hz-id">V3</span><strong data-i18n="z3_name">Orto</strong></div>
+                  <span class="hz-sched" id="hz-sched-2">Prossimo: --</span>
+                </div>
+                <button type="button" class="hz-toggle" data-remote-valve="2" aria-pressed="false">OFF</button>
+              </div>
+
+              <div class="hub-zone-row" data-hub-row="3">
+                <div class="hz-info">
+                  <div class="hz-top"><span class="hz-id">V4</span><strong data-i18n="z4_name">Cortile Posteriore</strong></div>
+                  <span class="hz-sched" id="hz-sched-3">Prossimo: --</span>
+                </div>
+                <button type="button" class="hz-toggle" data-remote-valve="3" aria-pressed="false">OFF</button>
+              </div>
+            </div>
+
+            <div class="hub-footnote">
+              <span data-i18n="hub_kbd_tip">Scorciatoia tastiera: Frecce direzionali, +/- per ruotare, Invio per Click, K per Long-Press 3s.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 3: ARCHITECTURAL BENTO GRID                                 -->
+    <!-- =================================================================== -->
+    <section id="specs" class="section-pad specs-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow" data-i18n="specs_eyebrow">INGEGNERIA HARDWARE &amp; SOFTWARE</span>
+          <h2 class="section-title" data-i18n="specs_title">Tutto quello che i grandi marchi chiudono dietro un paywall.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-hero" data-reveal style="--d:0s">
+            <div class="bento-copy">
+              <span class="mono-emerald">ZERO SCREWDRIVERS</span>
+              <h3 data-i18n="b1_title">Morsetti a leva + Diagnosi reale delle bobine</h3>
+              <p data-i18n="b1_body">
+                Apri lo sportello cablaggio, alzi le leve, inserisci i cavi delle elettrovalvole 24V AC e chiudi. Il circuito di sensing verifica che la bobina assorba davvero corrente e segnala subito cavi interrotti o cortocircuiti.
+              </p>
+            </div>
+            <div class="bento-img-wrap">
+              <img src="assets/stills/still_v2_068.webp" alt="Esploso interno KRAKEN 4 con PCB e morsetti rapidi" width="1920" height="1200" loading="lazy">
+            </div>
+          </article>
+
+          <article class="bento-card" data-reveal style="--d:.06s">
+            <span class="mono-subtle">OPEN SMART HOME</span>
+            <h3 data-i18n="b2_title">Home Assistant &amp; MQTT nativi</h3>
+            <p data-i18n="b2_body">
+              Auto-discovery immediata, broker TLS o locale, e interfaccia web integrata. Nessun account obbligatorio su server esteri.
+            </p>
+          </article>
+
+          <article class="bento-card" data-reveal style="--d:.12s">
+            <span class="mono-subtle">WEATHER INTELLIGENCE</span>
+            <h3 data-i18n="b3_title">Salto pioggia automatico gratis</h3>
+            <p data-i18n="b3_body">
+              Senza comprare sensori esterni: legge le precipitazioni locali via Open-Meteo e sospende i cicli quando ha già piovuto.
+            </p>
+          </article>
+
+          <article class="bento-card" data-reveal style="--d:.18s">
+            <span class="mono-subtle">FAILSAFE BY DESIGN</span>
+            <h3 data-i18n="b4_title">Acqua sempre chiusa in caso di guasto</h3>
+            <p data-i18n="b4_body">
+              Uscite in alta impedenza al boot, watchdog hardware a 45 secondi, auto-spegnimento su ogni comando remoto e scrittura anti-usura su memoria NVS.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 4: MARKET COMPARISON                                        -->
+    <!-- =================================================================== -->
+    <section id="compare" class="section-pad compare-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow" data-i18n="cmp_eyebrow">IL CONFRONTO</span>
+          <h2 class="section-title" data-i18n="cmp_title">Progettata contro l’obsolescenza programmata.</h2>
+        </div>
+
+        <div class="table-scroll-wrap" data-reveal style="--d:.08s">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="cmp_col_feat">Funzione</th>
+                <th scope="col" data-i18n="cmp_col_old">Centralina 1998</th>
+                <th scope="col" data-i18n="cmp_col_cheap">Box Cloud Cinese</th>
+                <th scope="col" data-i18n="cmp_col_big">Big Brand Wi-Fi</th>
+                <th scope="col" class="col-kraken">R-WORKS KRAKEN 4</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" data-i18n="cmp_r1">Interfaccia fisica sul dispositivo</th>
+                <td class="cell-no" data-i18n="cmp_r1_old">LCD anni ’90</td>
+                <td class="cell-no" data-i18n="cmp_r1_cheap">Assente</td>
+                <td class="cell-mid" data-i18n="cmp_r1_big">Rotella base</td>
+                <td class="cell-yes" data-i18n="cmp_r1_k4">OLED 128×64 + ALPS 7-vie</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="cmp_r2">100% funzionante offline &amp; senza abbonamenti</th>
+                <td class="cell-mid" data-i18n="cmp_yes">Sì</td>
+                <td class="cell-no" data-i18n="cmp_no">No (cloud forzato)</td>
+                <td class="cell-no" data-i18n="cmp_r2_big">Cloud proprietario</td>
+                <td class="cell-yes" data-i18n="cmp_r2_k4">Local-First · 0 €/mese</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="cmp_r3">Home Assistant &amp; MQTT nativo</th>
+                <td class="cell-no">—</td>
+                <td class="cell-no">—</td>
+                <td class="cell-no" data-i18n="cmp_r3_big">Chiuso</td>
+                <td class="cell-yes" data-i18n="cmp_r3_k4">Auto-Discovery nativo</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="cmp_r4">Morsetti a leva senza cacciavite + Wizard zone</th>
+                <td class="cell-no">—</td>
+                <td class="cell-no">—</td>
+                <td class="cell-no">—</td>
+                <td class="cell-yes" data-i18n="cmp_r4_k4">Di serie</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="cmp_r5">Diagnosi assorbimento bobine 24V AC</th>
+                <td class="cell-no">—</td>
+                <td class="cell-no">—</td>
+                <td class="cell-mid" data-i18n="cmp_r5_big">Solo modelli 300 €+</td>
+                <td class="cell-yes" data-i18n="cmp_r5_k4">Di serie</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 5: TRANSPARENT BATCH #1 EDITIONS + WAITLIST                 -->
+    <!-- =================================================================== -->
+    <section id="waitlist" class="section-pad waitlist-section">
+      <div class="container">
+        <div class="pricing-grid">
+          <article class="price-card" data-reveal style="--d:0s">
+            <span class="mono-subtle">RETROFIT EDITION</span>
+            <h3>KRAKEN 4 Core</h3>
+            <p class="price-tag">~89 €</p>
+            <p class="price-desc" data-i18n="p1_desc">
+              Per chi sostituisce una vecchia centralina e ha già il trasformatore 24V AC a muro.
+            </p>
+            <ul class="price-list">
+              <li data-i18n="p1_f1">Centralina KRAKEN 4 completa (4 zone 24V AC)</li>
+              <li data-i18n="p1_f2">OLED 128×64 + Joystick ALPS 7-vie + morsetti rapidi</li>
+              <li data-i18n="p1_f3">Home Assistant, MQTT, Web UI locale &amp; Meteo gratis</li>
+            </ul>
+          </article>
+
+          <article class="price-card price-card-featured" data-reveal style="--d:.1s">
+            <span class="featured-pill" data-i18n="p2_badge">CONSIGLIATA</span>
+            <span class="mono-emerald">PLUG &amp; PLAY KIT</span>
+            <h3>KRAKEN 4 Complete</h3>
+            <p class="price-tag">~109 €</p>
+            <p class="price-desc" data-i18n="p2_desc">
+              Kit completo pronto in 5 minuti: apri la scatola, fissi al muro, chiudi le leve e parti.
+            </p>
+            <ul class="price-list">
+              <li data-i18n="p2_f1">Tutto ciò che è incluso in KRAKEN 4 Core</li>
+              <li data-i18n="p2_f2">Alimentatore 24V AC certificato CE incluso</li>
+              <li data-i18n="p2_f3">Dima di foratura, viti/tasselli inox ed etichette cavi</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Waitlist Shell -->
+        <div class="waitlist-shell" data-reveal style="--d:.08s">
+          <div class="waitlist-intro">
+            <span class="section-eyebrow" data-i18n="wl_eyebrow">LOTTO 1 · PRODUZIONE SU RICHIESTA</span>
+            <h2 class="section-title" data-i18n="wl_title">Entra nella lista prioritaria.</h2>
+            <p class="waitlist-copy" data-i18n="wl_copy">
+              Nessun pagamento oggi. Costruiremo il primo lotto in serie limitata per i primi iscritti: lasciando la tua email riceverai l'accesso anticipato e ci aiuterai a calibrare le ultime scelte hardware.
+            </p>
+          </div>
+
+          <form id="waitlist-form" class="waitlist-form" novalidate>
+            <div class="form-field">
+              <label for="wl-email" class="field-label" data-i18n="wl_email_label">Indirizzo Email *</label>
+              <span id="wl-email-hint" class="field-hint" data-i18n="wl_email_hint">Formato: nome@esempio.it — zero spam, una sola mail al lancio.</span>
+              <input
+                type="email"
+                id="wl-email"
+                name="email"
+                required
+                autocomplete="email"
+                placeholder="you@domain.com"
+                aria-describedby="wl-email-hint"
+                data-error="wl-email-error"
+                class="text-input"
+              >
+              <div id="wl-email-error" class="error-msg">
+                <span class="err-badge" role="img" aria-label="Error">!</span>
+                <span data-i18n="wl_email_error">Inserisci un indirizzo email valido nel formato nome@esempio.it.</span>
+              </div>
+            </div>
+
+            <div class="survey-two-col">
+              <fieldset class="choice-fieldset">
+                <legend class="field-label" data-i18n="wl_zones_label">Zone del tuo giardino</legend>
+                <div class="pill-group">
+                  <label class="choice-pill"><input type="radio" name="zones" value="4" checked><span>1–4</span></label>
+                  <label class="choice-pill"><input type="radio" name="zones" value="6"><span>5–6</span></label>
+                  <label class="choice-pill"><input type="radio" name="zones" value="8+"><span>8+</span></label>
+                </div>
+              </fieldset>
+
+              <fieldset class="choice-fieldset">
+                <legend class="field-label" data-i18n="wl_ha_label">Usi Home Assistant?</legend>
+                <div class="pill-group">
+                  <label class="choice-pill"><input type="radio" name="home_assistant" value="yes" checked><span data-i18n="wl_ha_yes">Sì</span></label>
+                  <label class="choice-pill"><input type="radio" name="home_assistant" value="curious"><span data-i18n="wl_ha_curious">In futuro</span></label>
+                  <label class="choice-pill"><input type="radio" name="home_assistant" value="no"><span>No</span></label>
+                </div>
+              </fieldset>
+            </div>
+
+            <fieldset class="choice-fieldset">
+              <legend class="field-label" data-i18n="wl_ed_label">Versione preferita</legend>
+              <div class="pill-group">
+                <label class="choice-pill"><input type="radio" name="edition" value="core"><span>Core (~89 €)</span></label>
+                <label class="choice-pill"><input type="radio" name="edition" value="complete" checked><span>Complete (~109 €)</span></label>
+              </div>
+            </fieldset>
+
+            <div class="form-field">
+              <label for="wl-note" class="field-label" data-i18n="wl_note_label">Cosa vorresti vedere assolutamente? (opzionale)</label>
+              <textarea id="wl-note" name="note" rows="2" class="text-input textarea-input" data-i18n-placeholder="wl_note_ph" placeholder="Es. modulo 8 zone, box IP65 da esterno, sensore pioggia cablato..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block" id="wl-submit-btn">
+              <span data-i18n="wl_submit">Prenota accesso prioritario Lotto 1</span>
+            </button>
+
+            <div id="wl-success" class="wl-success" hidden tabindex="-1">
+              <strong data-i18n="wl_ok_title">Posto riservato nella lista Lotto 1.</strong>
+              <p data-i18n="wl_ok_body">Grazie! Ti avviseremo in anteprima appena apriremo gli ordini delle prime unità KRAKEN 4.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div class="brand-text">
+        <span class="brand-name">R-WORKS</span>
+        <span class="brand-sep">//</span>
+        <span class="mono-subtle">KRAKEN 4 · INDEPENDENT IOT HARDWARE</span>
+      </div>
+      <span class="mono-subtle">© 2026 R-WORKS</span>
+    </div>
+  </footer>
+</body>
+</html>
